@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tenin. – bedsheets meant for you</title>
+<meta name="claude:search" content="Brand website for Tenin, a bedsheet label with a yellow theme. Scrolling zooms from a sleeping person in a night bedroom into the floral bedsheet itself, landing on the first collection, Pressed Petals. Looks like a playful scroll-story landing page; also called a bedsheet brand site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;0,9..144,900;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#F8DE70;--yellow-deep:#E3BC38;--ink:#14110a;--paper:#FBF3E4;--rose:#8A4A5A;--bg:#FBF3E4;--fg:#14110a;--card:#fff;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130a;--fg:#FBF3E4;--card:#241d0d}}
+:root[data-theme="dark"]{--bg:#17130a;--fg:#FBF3E4;--card:#241d0d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.05rem/1.6 "DM Sans",system-ui,sans-serif}
+.serif{font-family:Fraunces,Georgia,serif}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 20px 14px;pointer-events:none}
+nav a{pointer-events:auto;text-decoration:none;color:var(--ink)}
+.logo{font:900 1.7rem/1 Fraunces,Georgia,serif;letter-spacing:-.03em}
+.pill{background:var(--ink);color:var(--yellow);padding:9px 18px;border-radius:99px;font-weight:700;font-size:.9rem}
+button{font:inherit;cursor:pointer;border:0}
+nav button{pointer-events:auto}
+.price{font:900 2.2rem/1.2 Fraunces,Georgia,serif;margin:14px 0 0}
+.price small{display:block;font:500 1rem/1.5 "DM Sans",system-ui,sans-serif}
+#cart{border:0;border-radius:24px;padding:24px;width:min(92vw,420px);max-height:90vh;background:var(--paper);color:var(--ink)}
+#cart::backdrop{background:rgba(20,17,10,.6)}
+#cart h3{font-size:2rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:700}
+#cart label{display:block;margin-top:12px;font-weight:700;font-size:.9rem}
+#cart input,#cart textarea{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid #c9b98f;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+.close{background:none;color:var(--ink);text-decoration:underline;padding:8px 0}
+#cart .btn{text-align:center;width:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* the dive */
+#dive{height:560vh;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--yellow)}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.zz{font:800 26px Fraunces,serif;fill:#14110a;animation:zz 3s ease-in-out infinite;opacity:0}
+.zz:nth-of-type(2){animation-delay:1s}.zz:nth-of-type(3){animation-delay:2s}
+@keyframes zz{0%{opacity:0;transform:translate(0,12px)}30%{opacity:.8}100%{opacity:0;transform:translate(14px,-26px)}}
+.cap{position:absolute;left:50%;top:50%;width:min(88vw,640px);text-align:center;opacity:0;transform:translate(-50%,-50%);pointer-events:none}
+.cap h2{margin:0;font:900 clamp(2.6rem,9vw,5.6rem)/.98 Fraunces,Georgia,serif;letter-spacing:-.035em;color:var(--ink)}
+.cap p{margin:14px 0 0;font-weight:500}
+.tag{display:inline-block;background:var(--ink);color:var(--yellow);padding:8px 18px;border-radius:99px;font-weight:700}
+.cap.low{top:auto;bottom:11vh;transform:translate(-50%,0)}
+#hint{margin-top:22px;font-weight:700}
+#card{background:var(--paper);color:var(--ink);border-radius:26px;padding:32px 28px;box-shadow:0 18px 60px rgba(60,30,0,.28)}
+#card small{color:var(--rose);font-weight:700}
+#card h2{color:var(--ink);font-style:italic;font-weight:800}
+.btn{display:inline-block;margin-top:14px;background:var(--ink);color:var(--yellow);padding:12px 22px;border-radius:99px;font-weight:700;text-decoration:none}
+
+/* after the dive */
+section.page{padding:clamp(56px,10vw,120px) 22px;max-width:1040px;margin:0 auto}
+h3{font:900 clamp(2rem,6vw,3.6rem)/1.02 Fraunces,Georgia,serif;letter-spacing:-.03em;margin:0 0 18px}
+.split{display:grid;gap:36px;align-items:center}
+@media(min-width:760px){.split{grid-template-columns:1fr 1fr}}
+.swatch{aspect-ratio:1;border-radius:28px;background:var(--yellow);display:grid;place-items:center;overflow:hidden}
+.swatch svg{width:100%;height:100%;display:block}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.facts li{background:var(--card);padding:12px 16px;border-radius:14px}
+.feel{display:grid;gap:16px}
+@media(min-width:760px){.feel{grid-template-columns:repeat(3,1fr)}}
+.feel div{background:var(--yellow);color:var(--ink);padding:26px;border-radius:22px}
+.feel div:nth-child(2){background:var(--ink);color:var(--yellow)}
+.feel div:nth-child(3){background:var(--paper)}
+.feel b{font:800 1.5rem/1.1 Fraunces,serif;display:block;margin-bottom:8px}
+.order{background:var(--yellow);color:var(--ink);border-radius:36px;padding:clamp(32px,7vw,72px);text-align:center}
+.order .btn{margin:8px 6px 0}
+.order .btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+footer{text-align:center;padding:30px 20px calc(40px + env(safe-area-inset-bottom,0px));font-size:.9rem;opacity:.8}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.zz{animation:none}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#dive">tenin.</a><button type="button" class="pill" id="openCart" aria-haspopup="dialog">Cart (<span id="count">0</span>)</button></nav>
+
+<div id="dive">
+ <div id="stage">
+  <svg id="scene" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A person asleep in bed under a floral bedsheet">
+   <defs>
+    <pattern id="pp" width="28" height="28" patternUnits="userSpaceOnUse">
+     <rect width="28" height="28" fill="#FBF3E4"/>
+     <g id="fl" fill="#E48CA6" transform="translate(7 7)"><circle cy="-3.6" r="2.7"/><circle cx="3.42" cy="-1.11" r="2.7"/><circle cx="2.12" cy="2.91" r="2.7"/><circle cx="-2.12" cy="2.91" r="2.7"/><circle cx="-3.42" cy="-1.11" r="2.7"/><circle r="1.7" fill="#F4C542"/></g>
+     <g fill="#EBC24A" transform="translate(21 21) scale(.7)"><circle cy="-3.6" r="2.7"/><circle cx="3.42" cy="-1.11" r="2.7"/><circle cx="2.12" cy="2.91" r="2.7"/><circle cx="-2.12" cy="2.91" r="2.7"/><circle cx="-3.42" cy="-1.11" r="2.7"/><circle r="1.7" fill="#B07A3A"/></g>
+    </pattern>
+   </defs>
+   <rect x="-3000" y="-3000" width="6800" height="3480" fill="#F8DE70"/>
+   <rect x="-3000" y="480" width="6800" height="3000" fill="#E3BC38"/>
+   <rect x="590" y="110" width="130" height="170" rx="65" fill="#172046"/>
+   <circle cx="655" cy="190" r="26" fill="#F8F0C8"/><circle cx="668" cy="182" r="22" fill="#172046"/>
+   <g fill="#F8F0C8"><circle cx="620" cy="150" r="2"/><circle cx="690" cy="150" r="1.6"/><circle cx="700" cy="235" r="2"/><circle cx="615" cy="245" r="1.5"/></g>
+   <rect x="80" y="250" width="30" height="230" rx="12" fill="#3A2A1C"/>
+   <rect x="80" y="440" width="650" height="40" rx="6" fill="#5A412B"/>
+   <rect x="105" y="405" width="605" height="45" rx="10" fill="#FFF8E1"/>
+   <ellipse cx="185" cy="390" rx="78" ry="28" fill="#fff"/>
+   <circle cx="190" cy="360" r="34" fill="#D9A073"/>
+   <path d="M156 356Q158 322 194 322Q230 324 226 354Q206 338 156 356Z" fill="#1C1410"/>
+   <path d="M176 363q6 5 12 0M198 363q6 5 12 0" stroke="#3a2418" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+   <path d="M222 384Q235 352 290 356Q400 340 520 352Q650 350 712 392L712 440Q450 455 222 440Z" fill="url(#pp)" stroke="#D4B24A" stroke-width="2"/>
+   <rect x="706" y="380" width="24" height="120" rx="10" fill="#3A2A1C"/>
+   <text class="zz" x="250" y="320">z</text><text class="zz" x="250" y="320">z</text><text class="zz" x="250" y="320">Z</text>
+  </svg>
+
+  <div class="cap" data-r="0,.11"><h2>tenin.</h2><p><span class="tag">its meant for you!!</span></p><p id="hint">Lie down. Scroll slowly.</p></div>
+  <div class="cap low" data-r=".13,.3"><h2>Long day.</h2><p><span class="tag">Lights off. Finally lying down.</span></p></div>
+  <div class="cap low" data-r=".32,.5"><h2>Pull it up.</h2><p><span class="tag">That first cool touch of the sheet.</span></p></div>
+  <div class="cap low" data-r=".52,.7"><h2>Feel that?</h2><p><span class="tag">Closer. Closer.</span></p></div>
+  <div class="cap low" data-r=".72,.88"><h2>Sink in.</h2></div>
+  <div class="cap" id="card" data-r=".9,1.1"><small>The first collection</small><h2>Pressed Petals</h2><p>A cotton bedsheet, printed with pink and yellow blooms.</p><p><b>₹620</b> with 2 pillow covers</p><button type="button" class="btn add">Add to cart</button></div>
+ </div>
+</div>
+
+<section class="page split" id="collection">
+ <div class="swatch"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-label="Pressed Petals print"><rect width="100" height="100" fill="url(#pp)" transform="scale(1.3)"/></svg></div>
+ <div>
+  <h3>Pressed Petals</h3>
+  <p>Our first collection. A soft cotton bedsheet with little flowers pressed into every inch, so your bed looks like a page from a spring notebook.</p>
+  <ul class="facts"><li>Cotton bedsheet with 2 pillow covers</li><li>Size: Single</li><li>Pink and yellow bloom print</li></ul>
+  <p class="price">₹620 <small>1 bedsheet + 2 pillow covers</small></p>
+  <button type="button" class="btn add">Add to cart</button>
+ </div>
+</section>
+
+<section class="page">
+ <h3>Made to be felt, not just seen.</h3>
+ <div class="feel">
+  <div><b>Soft first.</b>Cotton that feels good the moment you climb in.</div>
+  <div><b>Printed to bloom.</b>Flowers that stay bright, wash after wash.</div>
+  <div><b>Meant for you.</b>A bed that feels like yours, not like everyone’s.</div>
+ </div>
+</section>
+
+<section class="page" id="order">
+ <div class="order">
+  <h3>Ready to lie down?</h3>
+  <p>Add Pressed Petals to your cart and send the order to us on WhatsApp. For bulk and corporate orders, email us.</p>
+  <button type="button" class="btn" id="openCart2">View cart and order</button>
+  <a class="btn alt" href="https://instagram.com/tenin.co.in" rel="noopener">Instagram</a>
+  <a class="btn alt" href="mailto:teninforyou@gmail.com">Email us</a>
+ </div>
+</section>
+<footer>tenin. · its meant for you!!</footer>
+
+<dialog id="cart" aria-labelledby="cartTitle">
+ <div class="row"><h3 id="cartTitle">Your cart</h3><button type="button" class="close" id="closeCart">Close</button></div>
+ <div id="empty"><p>Your cart is empty.</p><button type="button" class="btn add">Add Pressed Petals, ₹620</button></div>
+ <div id="filled">
+  <div class="row"><div><b>Pressed Petals</b><br>Single bedsheet + 2 pillow covers<br>₹620 each</div>
+   <div class="qty"><button type="button" id="less" aria-label="Remove one">−</button><b id="qty" aria-live="polite">0</b><button type="button" id="more" aria-label="Add one">+</button></div></div>
+  <p class="row"><b>Total</b><b id="total"></b></p>
+  <label>Your name<input id="cname" autocomplete="name"></label>
+  <label>Delivery address with PIN code<textarea id="caddr" rows="3" autocomplete="street-address"></textarea></label>
+  <a class="btn" id="wa" target="_blank" rel="noopener">Order on WhatsApp</a>
+ </div>
+</dialog>
+
+<script>
+(function(){
+ var PRICE=620,PHONE='918921996155',KEY='tenin-cart',qty=0;
+ function $(id){return document.getElementById(id)}
+ try{qty=Math.max(0,parseInt(localStorage.getItem(KEY),10)||0)}catch(e){}
+ function render(){
+  $('count').textContent=$('qty').textContent=qty;
+  $('empty').hidden=qty>0;$('filled').hidden=qty===0;
+  $('total').textContent='₹'+(qty*PRICE).toLocaleString('en-IN');
+  var m='Hi tenin! I would like to order:\nPressed Petals bedsheet (Single) with 2 pillow covers\nQuantity: '+qty+'\nTotal: ₹'+(qty*PRICE).toLocaleString('en-IN');
+  var n=$('cname').value.trim(),a=$('caddr').value.trim();
+  if(n)m+='\nName: '+n;
+  if(a)m+='\nAddress: '+a;
+  $('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(m);
+ }
+ function set(n){qty=Math.max(0,Math.min(99,n));try{localStorage.setItem(KEY,qty)}catch(e){}render()}
+ function open(){if(!$('cart').open)$('cart').showModal()}
+ document.querySelectorAll('.add').forEach(function(b){b.onclick=function(){set(qty+1);open()}});
+ $('openCart').onclick=$('openCart2').onclick=open;
+ $('closeCart').onclick=function(){$('cart').close()};
+ $('more').onclick=function(){set(qty+1)};
+ $('less').onclick=function(){set(qty-1)};
+ $('cname').oninput=$('caddr').oninput=render;
+ render();
+})();
+(function(){
+ var dive=document.getElementById('dive'),svg=document.getElementById('scene'),
+ caps=[].slice.call(document.querySelectorAll('.cap'));
+ var W0=800,H0=600,CX0=400,CY0=300,W1=30,CX1=450,CY1=398;
+ function clamp(v){return Math.max(0,Math.min(1,v))}
+ function ease(t){return t*t*(3-2*t)}
+ function update(){
+  var r=dive.getBoundingClientRect(),span=r.height-window.innerHeight;
+  var p=clamp(-r.top/span);
+  var e=ease(clamp((p-.06)/.8));
+  var w=W0*Math.pow(W1/W0,e),h=w*H0/W0,t=(W0-w)/(W0-W1);
+  var cx=CX0+(CX1-CX0)*t,cy=CY0+(CY1-CY0)*t;
+  svg.setAttribute('viewBox',(cx-w/2)+' '+(cy-h/2)+' '+w+' '+h);
+  caps.forEach(function(c){
+   var a=c.dataset.r.split(',').map(Number),f=.04;
+   var o=clamp(Math.min((p-a[0])/f,(a[1]-p)/f));
+   c.style.opacity=o;
+   var y=(1-o)*18,base=c.id==='card'||!c.classList.contains('low')?'translate(-50%,-50%)':'translate(-50%,0)';
+   c.style.transform=base+' translateY('+y+'px)';
+   c.style.pointerEvents=o>.5?'auto':'none';
+   c.style.visibility=o>0?'visible':'hidden';
+  });
+ }
+ window.addEventListener('scroll',update,{passive:true});
+ window.addEventListener('resize',update);
+ update();
+})();
+</script>
+</body>
+</html>
